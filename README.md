@@ -94,7 +94,6 @@ Lua libraries, binary (C++, Rust, .NET) modules and base addons that other proje
 - [HolyLib](https://github.com/RaphaelIT7/gmod-holylib) - Server binary module that adds extra functions, optimisations and engine bug fixes. `No license` `C++`
 - [MySQLOO](https://github.com/FredyH/MySQLOO) - Object-oriented MySQL module for connecting servers to MySQL databases. `LGPL-2.1` `C++`
 - [PIXEL UI](https://github.com/TomDotBat/pixel-ui) - Optimised UI library intended to replace Derma and slower built-in drawing functions. `GPL-3.0` `Lua`
-- [RNDX](https://github.com/Srlion/RNDX) - Lightweight library for drawing rounded shapes quickly. `MIT` `Lua`
 - [VJ Base](https://github.com/DrVrej/VJ-Base) - Collection of bases for creating NPCs, weapons and other types of addons. `No license` `Lua`
 - [Wiremod](https://github.com/wiremod/wire) - Addon for wiring up gates, sensors, screens and chips to build automated contraptions. `Apache-2.0` `Lua`
 
@@ -107,7 +106,6 @@ Patches, fixes and tools that make the game launch, run or perform better.
 - [gmod-linux-patcher](https://github.com/ret-0/gmod-linux-patcher) - Script that makes the native Linux version of Garry's Mod more playable and faster. `No license` `Shell`
 - [gmod_perfutils](https://github.com/wrefgtzweve/gmod_perfutils) - Collection of scripts for finding performance bottlenecks in Garry's Mod. `No license` `Lua`
 - [GModPatchTool](https://github.com/solsticegamestudios/GModPatchTool) - Updates the game's Chromium (CEF) and fixes common launch and performance issues, especially on Linux, Proton and macOS. `GPL-3.0` `Rust`
-- [Hook Library](https://github.com/Srlion/Hook-Library) - Faster, lightweight replacement for the default hook system with priority support. `MIT` `Lua`
 - [SRC Repair](https://github.com/xvitaly/srcrepair) - Tool for tuning and cleaning up Steam and Source engine games, including Garry's Mod. `GPL-3.0` `C#`
 
 ## Learning Resources and Communities
@@ -123,9 +121,9 @@ Patches, fixes and tools that make the game launch, run or perform better.
 
 ## Contributing
 
-Contributions are welcome. Read the [contributing guide](CONTRIBUTING.md), or [suggest a project](../../issues/new?template=add-project.yml) and we'll add it for you.
+Contributions are welcome. Read the [contributing guide](CONTRIBUTING.md), or [suggest a project](https://github.com/Bambob01/awesome-gmod-opensource/issues/new?template=add-project.yml) and we'll add it for you.
 
-Spotted an archived project, broken link or wrong license tag? [Let us know](../../issues/new?template=update.yml), or fix it directly.
+Spotted an archived project, broken link or wrong license tag? [Let us know](https://github.com/Bambob01/awesome-gmod-opensource/issues/new?template=update.yml), or fix it directly.
 
 ## License
 
